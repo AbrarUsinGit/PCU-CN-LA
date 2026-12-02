@@ -1,0 +1,29 @@
+Steps to Perform – Experiment 05: IPv4 Packet Analysis
+1. Open Wireshark.
+2. Select your active Wi-Fi/Ethernet interface.
+3. Click Start Capturing.
+4. Open Chrome and visit any website.
+5. Wait a few seconds.
+6. Return to Wireshark and click Stop.
+7. Enter the display filter:
+ipv4
+
+
+8. Select any IPv4 packet from the Packet List.
+9. Expand Internet Protocol Version 4 in the Packet Details Pane.
+10. Observe these fields:
+- Version
+- Header Length
+- Differentiated Services
+- Total Length
+- Identification
+- Flags
+- Fragment Offset
+- Time to Live (TTL)
+- Protocol
+- Header Checksum
+- Source IP Address
+- Destination IP Address
+11. Record the observed values of these fields.
+12. Take a screenshot showing the expanded IPv4 header.
+13. Save the captured packets if required.

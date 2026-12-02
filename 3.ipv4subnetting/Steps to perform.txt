@@ -1,0 +1,30 @@
+Steps to Perform – IPv4 Subnetting
+1. Open Cisco Packet Tracer and create a new project.
+2. Add 1 router, 1 switch, and 4 PCs.
+3. Connect all PCs to the switch using Copper Straight-Through cables.
+4. Connect the switch to the router.
+5. Assign IP addresses to PCs:
+   - PC0: 192.168.100.1
+   - PC1: 192.168.100.2
+   - PC2: 192.168.100.3
+   - PC3: 192.168.100.4
+6. Set the subnet mask of all PCs to 255.255.255.128.
+7. Set the default gateway of all PCs to 192.168.100.126.
+8. Click the router → CLI and enter:
+enable
+configure terminal
+interface gigabitEthernet 0/0
+ip address 192.168.100.126 255.255.255.128
+no shutdown
+exit
+end
+
+
+9. Verify the router configuration using:
+show ip interface brief
+
+
+10. Open PC0 → Desktop → Command Prompt.
+11. Enter ping 192.168.100.2 to test connectivity with PC1.
+12. Verify successful ping replies.
+13. Save the Packet Tracer project.

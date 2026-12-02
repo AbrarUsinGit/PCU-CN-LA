@@ -1,0 +1,22 @@
+Practical – Steps to Perform
+1. Open Wireshark.
+2. Select your active network interface (Wi-Fi/Ethernet).
+3. Double-click the interface to start capturing packets.
+4. Browse a website or generate network traffic.
+5. Click the Stop button.
+6. Select a packet from the Packet List Pane.
+7. Expand and examine:
+   - Ethernet: Source and Destination MAC addresses.
+   - IP: Source and Destination IP addresses.
+   - TCP/UDP: Source and Destination port numbers.
+   - HTTP/DNS: Application-layer information.
+8. Apply display filters:
+   - icmp – ICMP packets.
+   - tcp – TCP packets.
+   - udp – UDP packets.
+   - dns – DNS packets.
+   - http – HTTP packets.
+9. Go to Statistics → Protocol Hierarchy.
+10. Right-click a TCP packet → Follow → TCP Stream.
+11. Save the capture using File → Save As.
+12. Done
